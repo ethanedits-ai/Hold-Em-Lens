@@ -1,0 +1,8 @@
+{
+  "name": "Hold ‘Em Lens: Know When to Fold 'Em",
+  "description": "AI-powered Texas Hold'em screenshot scanner, 5,000-iteration Monte Carlo equity simulator, hand strength & outs counter, and +EV/-EV pot odds decision calculator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
